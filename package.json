@@ -1,0 +1,16 @@
+{
+  "name": "quilt-block-composer",
+  "productName": "Quilt Block Composer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compose quilt patterns by rotating half-square triangle blocks in a grid and trying coordinated fabric palettes.",
+  "main": "main.cjs",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "test": "electron . --verify --disable-gpu"
+  },
+  "devDependencies": {
+    "electron": "45.3.0"
+  }
+}
