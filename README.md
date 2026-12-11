@@ -17,7 +17,7 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Click any cell to rotate its triangle. Choose a fabric palette and a grid from four to ten blocks per side. Changing grid size creates a new starting layout. Export the 600 × 600 PNG as a design reference.
+Click any cell to rotate its triangle. Choose a fabric palette and a grid from four to ten blocks per side. Changing grid size creates a new starting layout. Toggle Seam guides to include or hide cell borders in the preview and PNG. Export the 600 × 600 image as a design reference.
 
 The export is a visual plan and does not calculate fabric quantities or seam allowances.
 
