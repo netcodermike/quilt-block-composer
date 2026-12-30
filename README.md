@@ -35,3 +35,9 @@ npm test
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
+
+## Row and column rotations
+
+Choose one block, a whole row, or a column before rotating. Undo up to 50 turns, including grouped rotations. Reset and size changes start a new history.
+
+![Web preview of the new controls](docs/study.webp)
